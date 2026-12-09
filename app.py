@@ -24,3 +24,4 @@ if uploaded_file:
              use_container_width=True)
 
     st.info("Image uploaded successfully!")
+    
